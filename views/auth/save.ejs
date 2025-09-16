@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>createATask</title>
+    <link rel="styleSheet" href="/css/index.css">
+</head>
+<body>
+    <h1>Task Management</h1>
+    <form action="/task/add" method="post" id="save">
+    <header>
+        <input type="text" required placeholder="Title" name="title">
+    </header>
+        <br><br>
+        <input type="text" required placeholder="description" name="description">
+        <br><br>
+        <input type="text" required placeholder="status" name="status">
+        <br><br>
+        <input type="text" required placeholder="priority" name="priority">
+        <br><br>
+        <input id="submit" type="submit" value="save">
+        <br><br>
+        <input id="reset" type="reset" value="reset">
+    </form>
+</body>
+</html>
